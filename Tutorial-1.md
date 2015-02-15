@@ -12,7 +12,8 @@ customScatterPlot <- function(x, y) {
    plot (x, y, type = "n")
    points (x, y)
    title (main = "First plot")
-}```
+}
+```
 
 Here, the first command creates of the plotting space, the second command adds the points, and the third command writes a title at the top of the chart.
 
@@ -33,13 +34,14 @@ customRcssScatterPlot <- function(x, y, Rcss = NULL, Rcssclass = c()) {
    Rcssplot (x, y, type = "n", Rcss = Rcss, Rcssclass = Rcssclass)
    Rcsspoints (x, y, Rcss = Rcss, Rcssclass = Rcssclass)
    Rcsstitle (main="First Rcss plot", Rcss = Rcss, Rcssclass = Rcssclass)
-}```
+}
+```
 
 The "Rcss" in the function name is really not important at all. The other changes, however, are important. 
 
-In the function definition, there are now new arguments "Rcss" (with default set to NULL) and "Rcssclass" (with default set to an empty vector). These will allow us to plot data using different styles.
+In the function definition, there are now new arguments "Rcss" (with default set to `NULL`) and "Rcssclass" (with default set to an empty vector). These will allow us to plot data using different styles.
 
-In the body of the function, there are now "Rcss" prefixes before the plot() and points() calls. The style information from the function header is also passed on to these Rcssplot() and Rcsspoints() functions. 
+In the body of the function, there are now "Rcss" prefixes before the calls to `plot` and `points`. The style information from the function header is also passed on to these `Rcssplot` and `Rcsspoints` functions. 
 
 We can check that the function works by running it on test data as before
 
@@ -128,15 +130,15 @@ These four commands will produce four different-looking plots. Note how certain 
 
 The above examples can be tweaked and customized even further. Here are some ideas/exercises to try out. 
 
+
+
 1. Change the way points are displayed. For example, use different colors for their background and outline.
 
-..*Hint:* use parameters `col`, `bg`, `lwd` in the points block of the Rcss.
-
+  *Hint:* use parameters `col`, `bg`, `lwd` in the points block of the Rcss.  
 
 2. Change the way the axes are displayed. For example, adjust the spacing between the axes lines and the labels.
 
-..*Hint:* In function `customScatterPlot`, prevent plot() from drawing axes automatically and draw them separately using R's axis() commands. Then correspondingly tweak the Rcssplot version of the function. Add corresponding blocks in the Rcss file. 
-
+  *Hint:* In function `customScatterPlot`, prevent `plot` from drawing axes automatically and draw them separately using R's `axis` commands. Then correspondingly tweak the Rcssplot version of the function. Add corresponding blocks in the Rcss file.  
 
 3. Try to code a function for a scatter plot which allows the user to customize all the features as above (style of points, title, and axes). Compare the length of this traditional implementation with the Rcssplot version.
 
