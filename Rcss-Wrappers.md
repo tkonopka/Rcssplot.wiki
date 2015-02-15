@@ -1,0 +1,21 @@
+The Rcssplot package provides wrappers for many of R's base graphic functions. Each wrapper accepts graphical settings through an Rcss style sheet object. Below is the complete set of wrappers.
+
+
+| R base | Rcssplot wrapper |
+--- | --- | 
+abline | Rcssabline | 
+axis | Rcssaxis | 
+jpeg | Rcssjpeg | 
+legend | Rcsslegend | 
+lines | Rcsslines | 
+mtext | Rcssmtext | 
+par | Rcsspar |
+pdf | Rcsspdf |
+plot | Rcssplot |
+png | Rcsspng | 
+points | Rcsspoints | 
+polygon | Rcsspolygon | 
+rect | Rcssrect | 
+text | Rcsstext | 
+title | Rcsstitle | 
+
