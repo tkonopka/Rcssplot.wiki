@@ -3,7 +3,7 @@ In this first tutorial, we will look at how to use Rcssplot to customize visuali
 The procedure has four steps. First, we create a custom plot function that uses R's base graphics functions. Second, we transform this function into another one that takes style sheets as input. Third, we create style definitions that match the custom plotting function. Fourth, we test the whole system and tweak the style sheets as necessary.
 
 
-### Step 1 - custom plot function with base graphics
+### Step 1 - write a plot function using base graphics
 
 In the first step, we create a custom plot function using R's base graphics functions. For example, a custom scatter plot function may look like this.
 
