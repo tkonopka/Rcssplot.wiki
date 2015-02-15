@@ -11,7 +11,7 @@ This approach is great for interactive data exploration. We type a small command
 Yet the simplicity also has disadvantages. 
 
 
-## Complex plots
+### Complex plots
 
 What happens if we want customize other elements of the chart? In R we can tune every aspect of a chart (colors, widths, positions, etc. of symbols, lines, axes, labels, etc.) But if specify each property within the `plot` command, the code soon becomes unwieldy. 
 
@@ -23,14 +23,14 @@ So, what to do? Similar difficulties arose in web design many years ago.
 The web community solved them with [cascading style sheets](http://www.w3.org/Style/CSS/Overview.en.html).
 
 
-## Style sheets
+### Style sheets
 
 In web design, the content and the aesthetics of a web page are clearly separated. The content is programmed using hypertext markup language ([HTML](http://www.w3schools.com/html/default.asp)). The look-and-feel is defined via cascading style sheets ([css](http://www.w3schools.com/css/)). 
 
 The separation is powerful. It allows a designer to tweak the look of an entire web site by modifying a few settings in a dedicated file. At the same time, it allows a developer to navigate/debug the functionality of a page without looking at (and maybe breaking) code dealing only with graphics.
 
 
-## Style sheets in R
+### Style sheets in R
 
 The aim of the Rcssplot package is to provide an equivalent of cascading style sheets for the R environment. Style sheets in R should separate data from aesthetics. They would thereby simplify data analysis and data visualization.
 
@@ -53,7 +53,7 @@ Rcssplot (x, y, Rcss = mystyle)
 Here, the function `Rcssplot` replaces the previous `plot` to allow the package to interpret and apply the desired style. 
 
 
-## Action!
+### Action
 
 The simple example may not look impressive at first. But the method does pay dividends when dealing with complex compositions. 
 
