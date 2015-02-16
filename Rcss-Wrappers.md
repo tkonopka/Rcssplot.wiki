@@ -5,6 +5,10 @@ The Rcssplot package provides wrappers for many of R's base graphic functions. E
 --- | --- | 
 abline | Rcssabline | 
 axis | Rcssaxis | 
+barplot | Rcssbarplot |
+box | Rcssbox |
+boxplot | Rcssboxplot |
+hist | Rcsshist |
 jpeg | Rcssjpeg | 
 legend | Rcsslegend | 
 lines | Rcsslines | 
@@ -16,6 +20,7 @@ png | Rcsspng |
 points | Rcsspoints | 
 polygon | Rcsspolygon | 
 rect | Rcssrect | 
+stripchart | Rcssstripchart |
 text | Rcsstext | 
 title | Rcsstitle | 
 
