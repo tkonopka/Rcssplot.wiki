@@ -19,3 +19,6 @@ environment. It provides a means to separate the aesthetics from the data crunch
 [Related works](https://github.com/tkonopka/Rcssplot/wiki/Related-works)
 
 
+### Development
+
+Rcssplot is still under development. Any comments or bug reports are welcome.
