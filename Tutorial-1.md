@@ -23,7 +23,11 @@ We can test the function works by running it with some test data, for example fr
 customScatterPlot (mtcars$hp, mtcars$mpg)
 ```
 
+&nbsp;
+![](https://cloud.githubusercontent.com/assets/7260190/6651442/42547cf2-ca3a-11e4-8ae4-28272fa7d8c1.png)
+&nbsp;
 
+Let's ignore the labeling on the axes. Apart from that, the plot looks quite 'normal'.
 
 ### Step 2 - make the plot function compatible with Rcss
 
@@ -50,12 +54,16 @@ library(Rcssplot)
 customRcssScatterPlot (mtcars$hp, mtcars$mpg)
 ```
 
-This should give an equivalent result to the old function.
+&nbsp;
+![](https://cloud.githubusercontent.com/assets/7260190/6651443/455556c4-ca3a-11e4-9315-84dac7912e64.png)
+&nbsp;
+
+This is equivalent to output of the previous function. (Well, the title is different)
 
 
 ### Step 3 - create a style sheet
 
-We now have to define a style for plotting. In a separate file, we therefore enter css definitions. Let's work with the following declaration blocks
+We now define a style for plotting. In a separate file, let's enter the following declaration blocks
 
 ```
 points {
@@ -72,15 +80,13 @@ points, title {
 }
 ```
 
-Let's look at each of the blocks in more detail.
-
 The first block states that points should be plotted using symbols (`pch`) with code 19 (closed circles). 
 
 The second block defines properties for the title. The title text is defined as bold (`font`) and aligned to the right (`adj`).
 
 The third blocks sets a color property (`col`). Because the declaration includes two items before the braces, the color property is defined for both the points and the title.
 
-Now, let's introduce classes. Let's add the following two new blocks.
+Now, let's introduce classes. Here are two additional declaration blocks.
 
 ```
 points.large {
@@ -96,7 +102,7 @@ The first block defines the size of the symbols (`cex`) as twice as large as usu
 
 The next block defines another subclass (`red`) in which points are colored red. 
 
-Ok, let's save this style definition into a file, e.g. `customstyle.Rcss`.
+Ok, let's save this style definition file, e.g. `customstyle.Rcss`.
 
 
 ### Step 4 - plot data with style
@@ -107,9 +113,9 @@ Back in the R environment, let's load the style definition and then apply the st
 customstyle = Rcss("customstyle.Rcss")
 ```
 
-The first command here loads the library and the second command loads the style sheet. If the style file is formatted correctly, this command should finish without producing output. If the Rcss definitions are not formated properly (as above), you will see some error messages.
+This command loads the style sheet. If the style file is formatted correctly, it should finish without producing output. If the Rcss definitions are not formated properly (as above), you will see some error messages.
 
-Let's apply the style sheets to our custom plot. 
+Now let's apply the style sheets to our custom plot. 
 
 ```
 customRcssScatterPlot (mtcars$hp, mtcars$mpg, 
@@ -122,7 +128,11 @@ customRcssScatterPlot (mtcars$hp, mtcars$mpg,
 		Rcss = customstyle, Rcssclass = c("large", "red"))
 ```
 
-These four commands will produce four different-looking plots. Note how certain requests specified in the style sheet are either incorporated or ignored in the plot depending on what classes are passed in to Rcssclass argument.
+&nbsp;
+![](https://cloud.githubusercontent.com/assets/7260190/6651444/473eacc4-ca3a-11e4-9372-485b54c72ad6.png)
+&nbsp;
+
+These four commands produce four different-looking plots. Note how certain requests specified in the style sheet are either incorporated or ignored in the plot depending on what classes are passed to the Rcssclass argument.
 
 
 
