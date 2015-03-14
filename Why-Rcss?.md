@@ -55,12 +55,11 @@ Here, the function `Rcssplot` replaces the previous `plot` to allow the package 
 
 ### Action
 
-The simple example may not look impressive at first. But the method does pay dividends when dealing with more complex compositions. 
+The simple example above may not look impressive at first. But the method does pay dividends when preparing more complex compositions. 
 
-Consider the two charts below. They were created using the same R code; all differences between them are due to style sheets. 
+Consider the two charts below. They were created using the same R code; all differences between them are induced by style sheets, not by tweaking an R script. 
 
 &nbsp;
 ![](https://cloud.githubusercontent.com/assets/7260190/6651254/e67084c4-ca31-11e4-8c8b-88ccac3489a0.png)
 
-&nbsp;
-The tutorials and documentation explain how to use the Rcssplot package for your plots.
+
