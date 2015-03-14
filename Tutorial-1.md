@@ -11,16 +11,16 @@ In the first step, we create a custom plot function using R's base graphics func
 customScatterPlot <- function(x, y) {
    plot (x, y, type = "n")
    points (x, y)
-   title (main = "First plot")
+   title (main = "Base graphics")
 }
 ```
 
 Here, the first command creates of the plotting space, the second command adds the points, and the third command writes a title at the top of the chart.
 
-We can test the function works by running it with some test data, for example from the "cars" data frame provided with R, 
+We can test the function works by running it with some test data, for example from the "mtcars" data frame provided with R, 
 
 ```
-customScatterPlot (cars$hp, cars$mpg)
+customScatterPlot (mtcars$hp, mtcars$mpg)
 ```
 
 
@@ -33,7 +33,7 @@ In the second step, we edit the custom function to enable Rcss functionality.
 customRcssScatterPlot <- function(x, y, Rcss = NULL, Rcssclass = c()) {
    Rcssplot (x, y, type = "n", Rcss = Rcss, Rcssclass = Rcssclass)
    Rcsspoints (x, y, Rcss = Rcss, Rcssclass = Rcssclass)
-   Rcsstitle (main="First Rcss plot", Rcss = Rcss, Rcssclass = Rcssclass)
+   Rcsstitle (main="Rcss plot", Rcss = Rcss, Rcssclass = Rcssclass)
 }
 ```
 
@@ -46,7 +46,8 @@ In the body of the function, there are now "Rcss" prefixes before the calls to `
 We can check that the function works by running it on test data as before
 
 ```
-customRcssScatterPlot (cars$hp, cars$mpg)
+library(Rcssplot)
+customRcssScatterPlot (mtcars$hp, mtcars$mpg)
 ```
 
 This should give an equivalent result to the old function.
@@ -103,8 +104,7 @@ Ok, let's save this style definition into a file, e.g. `customstyle.Rcss`.
 Back in the R environment, let's load the style definition and then apply the styles to plot our data. 
 
 ```
-library("Rcssplot")
-customstyle = Rcss("customstyle")
+customstyle = Rcss("customstyle.Rcss")
 ```
 
 The first command here loads the library and the second command loads the style sheet. If the style file is formatted correctly, this command should finish without producing output. If the Rcss definitions are not formated properly (as above), you will see some error messages.
@@ -112,13 +112,13 @@ The first command here loads the library and the second command loads the style 
 Let's apply the style sheets to our custom plot. 
 
 ```
-customRcssScatterPlot (cars$hp, cars$mpg, 
+customRcssScatterPlot (mtcars$hp, mtcars$mpg, 
 		Rcss = customstyle)
-customRcssScatterPlot (cars$hp, cars$mpg, 
+customRcssScatterPlot (mtcars$hp, mtcars$mpg, 
 		Rcss = customstyle, Rcssclass = c("large"))
-customRcssScatterPlot (cars$hp, cars$mpg, 
+customRcssScatterPlot (mtcars$hp, mtcars$mpg, 
 		Rcss = customstyle, Rcssclass = c("red"))
-customRcssScatterPlot (cars$hp, cars$mpg, 
+customRcssScatterPlot (mtcars$hp, mtcars$mpg, 
 		Rcss = customstyle, Rcssclass = c("large", "red"))
 ```
 
