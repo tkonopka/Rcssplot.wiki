@@ -8,10 +8,13 @@ axis | Rcssaxis |
 barplot | Rcssbarplot |
 box | Rcssbox |
 boxplot | Rcssboxplot |
+contour | Rcsscontour |
+grid | Rcssgrid |
 hist | Rcsshist |
 jpeg | Rcssjpeg | 
 legend | Rcsslegend | 
 lines | Rcsslines | 
+matplot | Rcssmatplot |
 mtext | Rcssmtext | 
 par | Rcsspar |
 pdf | Rcsspdf |
