@@ -25,5 +25,5 @@ polygon | Rcsspolygon |
 rect | Rcssrect | 
 stripchart | Rcssstripchart |
 text | Rcsstext | 
-title | Rcsstitle | 
+
 
