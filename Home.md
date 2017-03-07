@@ -11,4 +11,4 @@ Styling through css means that you can alter the appearance of a visualization b
 
 ### Development
 
-Rcssplot is availble through github or [CRAN](https://cran.r-project.org/web/packages/Rcssplot/index.html). Any comments or bug reports are welcome.
+Rcssplot is availble through github or [CRAN](https://CRAN.R-project.org/package=Rcssplot). Any comments or bug reports are welcome.
